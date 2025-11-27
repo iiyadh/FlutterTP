@@ -1,7 +1,3 @@
-Here is a **complete, clean, professional README.md** for your Flutter app **Atlas Géographique**.
-You can copy–paste it directly into your GitHub repo.
-
----
 
 # 🌍 Atlas Géographique — Flutter App
 
@@ -178,7 +174,7 @@ flutter run
 
 ## 👤 Auteur
 
-**Nom : *Votre Prénom***
+**Nom : *Tabai Iyadh***
 Projet réalisé sous la supervision de **Wahid Hamdi**
 
 ---
@@ -188,11 +184,3 @@ Projet réalisé sous la supervision de **Wahid Hamdi**
 Ce projet est réalisé uniquement dans un **but pédagogique**.
 
 ---
-
-If you want, I can also generate:
-
-✔ A professional GitHub description
-✔ Badges (Flutter version, platform, license)
-✔ Screenshots section with placeholders
-
-Just tell me!
